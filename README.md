@@ -29,7 +29,7 @@
 
 Friendships rarely end in a fight. Most of the time, nobody gets in touch anymore. I noticed weeks passing without hearing from people I care about, and birthdays reaching me one day too late.
 
-Contacts apps store numbers, not relationships. I wanted one quiet place that tells me who I have not heard from in a while, remembers what we talked about last time and keeps birthdays and gift ideas together. So I built Relationship Buddy.
+A contacts app stores phone numbers, but it does not tell me when I last spoke to someone. Relationship Buddy does: it shows who I have not heard from in a while, remembers what we talked about last time and keeps birthdays and gift ideas together.
 
 ## What it does
 
@@ -92,6 +92,6 @@ In development. Notifications, the AI connection and a test on a physical iPhone
 
 ## Contact
 
-Built by **Ebenezer** ([@daebi-dev](https://github.com/daebi-dev)). Questions, ideas or feedback? I would love to hear from you, reach out via my GitHub profile.
+Built by **Ebenezer**, software engineer in Hamburg. The case study on my website explains the app in more detail: [relationship-buddy](https://ebenezer.daebi.workers.dev/projekte/relationship-buddy). For questions or feedback, use the [contact form](https://ebenezer.daebi.workers.dev/#kontakt).
 
 <sub>© Ebenezer. All rights reserved. This repository contains no source code of the app.</sub>
